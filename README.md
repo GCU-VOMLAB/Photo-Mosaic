@@ -36,9 +36,6 @@
   </tr>
 </table>
 
-<p align="center">
-  <sub>Illustrative reconstruction of the staff region using sample photographs.</sub>
-</p>
 
 <br>
 
@@ -46,7 +43,7 @@
   <img src="assets/overview.png" alt="Illustrative overview of the photo mosaic workflow" width="100%">
 </p>
 <p align="center">
-  <sub>Illustrative overview of image matching and photo mosaic construction.</sub>
+  <sub>Overview of image matching and photo mosaic construction.</sub>
 </p>
 
 <br>
