@@ -70,8 +70,8 @@ The project uses a Jeju-themed image collection featuring natural landscapes, cu
 
 | Component | Requirement |
 | :--- | :--- |
-| Python | 3.8 or later |
-| Blender | 4.0 or later |
+| Python | 3.8 |
+| Blender | 4.0 |
 | Dependencies | OpenCV, NumPy, psutil |
 
 <br>
