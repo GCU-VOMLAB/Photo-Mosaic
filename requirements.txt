@@ -1,0 +1,9 @@
+# 1단계: 모자이크 배치 정보 생성 (generate_mosaic.py)
+opencv-python>=4.5
+numpy>=1.21
+psutil>=5.8
+
+# 테스트
+pytest>=7.0
+
+# 2단계(build_blender_scene.py)는 Blender 내장 Python 에서 실행되므로 별도 설치가 필요 없다.
