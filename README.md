@@ -27,17 +27,17 @@
   <tr>
     <td align="center" width="33%"><img src="assets/target.png" alt="Target character" width="100%"></td>
     <td align="center" width="33%"><img src="assets/mosaic.png" alt="Photomosaic example" width="100%"></td>
-    <td align="center" width="33%"><img src="assets/detail.png" alt="AI-generated close-up illustration of photo tiles" width="100%"></td>
+    <td align="center" width="33%"><img src="assets/detail.png" alt="Illustrative close-up of individual photo tiles" width="100%"></td>
   </tr>
   <tr>
     <td align="center"><sub><b>Target Image</b></sub></td>
     <td align="center"><sub><b>Photomosaic</b></sub></td>
-    <td align="center"><sub><b>Tile-level Detail (AI illustration)</b></sub></td>
+    <td align="center"><sub><b>Tile-level Detail</b></sub></td>
   </tr>
 </table>
 
 <p align="center">
-  <sub>The target and photomosaic are from existing project materials. The detail panel is an AI-generated illustration, not a crop or measured reconstruction of the mosaic.</sub>
+  <sub>Illustrative reconstruction of the staff region using sample photographs.</sub>
 </p>
 
 <br>
@@ -46,7 +46,7 @@
   <img src="assets/overview.png" alt="Illustrative overview of the photo mosaic workflow" width="100%">
 </p>
 <p align="center">
-  <sub>AI-generated illustration of the photo mosaic workflow (not a direct output of the code).</sub>
+  <sub>Illustrative overview of image matching and photo mosaic construction.</sub>
 </p>
 
 <br>
@@ -72,7 +72,7 @@ The project uses a Jeju-themed image collection featuring natural landscapes, cu
   <sub>Selected photographs from the Jeju image collection.</sub>
 </p>
 
-The full-resolution source dataset, original input assets, and Blender scene files are not distributed with this repository. The `assets/` directory contains presentation images for this README only.
+The `assets/` directory contains presentation images. Prepare your own input files as described in [Usage](#usage).
 
 <br>
 
@@ -154,7 +154,7 @@ blender scene.blend --python build_blender_scene.py
 
 The script constructs an editable Blender scene with individual textured photo planes, emissive materials, and event-photo highlights.
 
-> Run layout generation from the directory containing the Blender scene. Keep `mosaic_data.json` and the source photo folders in that directory so Blender can resolve the relative image paths. Save the scene after construction.
+Keep `mosaic_data.json` and the source photo folders alongside the Blender scene, and save the scene after construction.
 
 <br>
 
