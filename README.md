@@ -26,8 +26,8 @@
 <table align="center">
   <tr>
     <td align="center" width="33%"><img src="assets/target.png" alt="Target character" width="100%"></td>
-    <td align="center" width="33%"><img src="assets/mosaic.png" alt="Photomosaic example" width="100%"></td>
-    <td align="center" width="33%"><img src="assets/detail.png" alt="Illustrative close-up of individual photo tiles" width="100%"></td>
+    <td align="center" width="33%"><img src="assets/mosaic.jpg" alt="Photomosaic example" width="100%"></td>
+    <td align="center" width="33%"><img src="assets/detail.jpg" alt="Illustrative close-up of individual photo tiles" width="100%"></td>
   </tr>
   <tr>
     <td align="center"><sub><b>Target Image</b></sub></td>
