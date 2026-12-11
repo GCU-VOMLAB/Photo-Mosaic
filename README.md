@@ -48,7 +48,7 @@
 
 <br>
 <br>
----
+
 
 ## Overview
 
@@ -128,6 +128,8 @@ Photo-Mosaic/
 
 Source photographs can be provided in JPG, JPEG, or PNG format. To prioritize specific event photographs, list their filenames in `select_person.txt`, one per line.
 <br>
+<br>
+
 ### 2. Generate the Mosaic Layout
 
 Run the following command from the project directory:
@@ -138,6 +140,8 @@ python generate_mosaic.py --target_image ./character/chunga-resize.png --event s
 
 The generated mosaic layout is saved as `mosaic_data.json`.
 <br>
+<br>
+
 ### 3. Construct the Blender Scene
 
 Open `scene.blend` in Blender, navigate to the **Scripting** workspace, open `build_blender_scene.py`, and select **Run Script**.
@@ -152,6 +156,7 @@ The script constructs an editable Blender scene with individual textured photo p
 
 Keep `mosaic_data.json` and the source photo folders alongside the Blender scene, and save the scene after construction.
 
+<br>
 <br>
 <br>
 
