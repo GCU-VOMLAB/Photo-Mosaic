@@ -47,7 +47,7 @@
 </p>
 
 <br>
-
+<br>
 ---
 
 ## Overview
@@ -65,12 +65,8 @@ The project uses a Jeju-themed image collection featuring natural landscapes, cu
 <p align="center">
   <img src="assets/dataset.png" alt="Selected photographs from the Jeju image collection" width="100%">
 </p>
-<p align="center">
-  <sub>Selected photographs from the Jeju image collection.</sub>
-</p>
 
-The `assets/` directory contains presentation images. Prepare your own input files as described in [Usage](#usage).
-
+<br>
 <br>
 
 ## Requirements
@@ -81,6 +77,7 @@ The `assets/` directory contains presentation images. Prepare your own input fil
 | Blender | 4.0 or later |
 | Dependencies | OpenCV, NumPy, psutil |
 
+<br>
 <br>
 
 ## Project Structure
@@ -98,6 +95,7 @@ Photo-Mosaic/
 ```
 
 <br>
+<br>
 
 ## Installation
 
@@ -109,6 +107,7 @@ pip install -r requirements.txt
 
 Scene construction runs in Blender's built-in Python environment.
 
+<br>
 <br>
 
 ## Usage
@@ -128,7 +127,7 @@ Photo-Mosaic/
 ```
 
 Source photographs can be provided in JPG, JPEG, or PNG format. To prioritize specific event photographs, list their filenames in `select_person.txt`, one per line.
-
+<br>
 ### 2. Generate the Mosaic Layout
 
 Run the following command from the project directory:
@@ -138,7 +137,7 @@ python generate_mosaic.py --target_image ./character/chunga-resize.png --event s
 ```
 
 The generated mosaic layout is saved as `mosaic_data.json`.
-
+<br>
 ### 3. Construct the Blender Scene
 
 Open `scene.blend` in Blender, navigate to the **Scripting** workspace, open `build_blender_scene.py`, and select **Run Script**.
@@ -153,6 +152,7 @@ The script constructs an editable Blender scene with individual textured photo p
 
 Keep `mosaic_data.json` and the source photo folders alongside the Blender scene, and save the scene after construction.
 
+<br>
 <br>
 
 ## Acknowledgments
