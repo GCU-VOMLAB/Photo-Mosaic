@@ -42,9 +42,6 @@
 <p align="center">
   <img src="assets/overview.png" alt="Illustrative overview of the photo mosaic workflow" width="100%">
 </p>
-<p align="center">
-  <sub>Overview of image matching and photo mosaic construction.</sub>
-</p>
 
 <br>
 <br>
