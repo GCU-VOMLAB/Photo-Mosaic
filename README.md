@@ -84,8 +84,8 @@ The original image dataset, target images, and Blender scene files are not inclu
 
 | Component | Requirement |
 | :--- | :--- |
-| Python | 3.8 or later |
-| Blender | 4.0 or later |
+| Python | 3.8 |
+| Blender | 4.0 |
 | Dependencies | OpenCV, NumPy, psutil |
 
 ## Project Structure
