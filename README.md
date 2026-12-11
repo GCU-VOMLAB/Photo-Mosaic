@@ -159,4 +159,4 @@ Keep `mosaic_data.json` and the source photo folders alongside the Blender scene
 
 ## Acknowledgments
 
-This work was supported by the Institute of Information & Communications Technology Planning & Evaluation (IITP) under the Leading Generative AI Human Resources Development (Grant No. IITP-2026-RS-2026-25545512) grant funded by the Korea government (MSIT).
+This work was supported by Institute of Information & communica- tions Technology Planning & Evaluation (IITP) under the Leading Generative AI Human Resources Development (Grant No. IITP- 2026-RS-2026-25545512) grant funded by the Korea government (MSIT), and by National Research Foundation of Korea (NRF) grant funded by the Korean government (MSIT) (Grant No. RS-2025- 00554526).
