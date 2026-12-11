@@ -1,15 +1,18 @@
-<h1 align="center">Photo Mosaic Framework</h1>
+<h1 align="center">Photo Mosaic</h1>
 
 <p align="center">
   <b>RGB-Based Photo Matching and Automated Scene Construction in Blender</b>
 </p>
+
+<br>
 
 <p align="center">
   <a href="#overview">Overview</a> &nbsp;·&nbsp;
   <a href="#requirements">Requirements</a> &nbsp;·&nbsp;
   <a href="#project-structure">Project Structure</a> &nbsp;·&nbsp;
   <a href="#installation">Installation</a> &nbsp;·&nbsp;
-  <a href="#usage">Usage</a>
+  <a href="#usage">Usage</a> &nbsp;·&nbsp;
+  <a href="#acknowledgments">Acknowledgments</a>
 </p>
 
 <p align="center">
@@ -18,80 +21,76 @@
   <img src="https://img.shields.io/badge/OpenCV-4.5%2B-555555?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV 4.5+">
 </p>
 
-<!--
-RESULT IMAGES
-After uploading the README to GitHub, attach three images directly in the editor.
-Replace the three placeholder URLs with the generated attachment URLs, then
-remove the opening and closing comment markers around this block.
-Use only images approved for public release.
+<br>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%"><img src="assets/target.png" alt="Target character" width="100%"></td>
+    <td align="center" width="33%"><img src="assets/mosaic.png" alt="Photomosaic example" width="100%"></td>
+    <td align="center" width="33%"><img src="assets/detail.png" alt="AI-generated close-up illustration of photo tiles" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Target Image</b></sub></td>
+    <td align="center"><sub><b>Photomosaic</b></sub></td>
+    <td align="center"><sub><b>Tile-level Detail (AI illustration)</b></sub></td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="TARGET_IMAGE_URL" alt="Target image" width="30%">
-  <img src="MOSAIC_IMAGE_URL" alt="Photo mosaic" width="30%">
-  <img src="DETAIL_IMAGE_URL" alt="Individual photo tiles" width="30%">
+  <sub>The target and photomosaic are from existing project materials. The detail panel is an AI-generated illustration, not a crop or measured reconstruction of the mosaic.</sub>
 </p>
-<p align="center">
-  <sub>Target Image &nbsp;·&nbsp; Photomosaic &nbsp;·&nbsp; Tile-level Detail</sub>
-</p>
--->
 
-<!--
-CONCEPT VISUALIZATION
-Attach the concept illustration directly in the GitHub README editor.
-Replace CONCEPT_IMAGE_URL with its attachment URL, then remove the
-opening and closing comment markers around this block.
+<br>
 
 <p align="center">
-  <img src="CONCEPT_IMAGE_URL" alt="Illustrative overview of the photo mosaic workflow" width="100%">
+  <img src="assets/overview.png" alt="Illustrative overview of the photo mosaic workflow" width="100%">
 </p>
 <p align="center">
-  <sub>Concept visualization of the photo mosaic workflow, from source photographs and color matching to mosaic construction. AI-generated illustration; not a direct output of the code.</sub>
+  <sub>AI-generated illustration of the photo mosaic workflow (not a direct output of the code).</sub>
 </p>
--->
+
+<br>
 
 ---
 
 ## Overview
 
-**Photo Mosaic Framework** is an automated pipeline for constructing photo-based visual compositions in Blender. It combines RGB-based image matching, mosaic layout generation, and procedural scene construction to transform collections of photographs into editable scenes composed of individual photo tiles.
+**Photo Mosaic** is an automated pipeline for constructing photo-based visual compositions in Blender. It combines RGB-based image matching, mosaic layout generation, and procedural scene construction to transform collections of photographs into editable scenes composed of individual photo tiles.
 
 The framework supports priority photo placement, emissive materials, and dedicated highlights for event photographs, providing a flexible foundation for large-scale visual content creation.
+
+<br>
 
 ### Image Dataset
 
 The project uses a Jeju-themed image collection featuring natural landscapes, cultural sites, and local scenery as source photographs. Additional event photographs can be supplied for priority placement.
 
-<!--
-DATASET SAMPLES (optional)
-Replace each placeholder with a GitHub attachment URL and uncomment this block.
-Use only publicly shareable sample photographs.
-
 <p align="center">
-  <img src="DATASET_IMAGE_01_URL" alt="Dataset sample 1" width="18%">
-  <img src="DATASET_IMAGE_02_URL" alt="Dataset sample 2" width="18%">
-  <img src="DATASET_IMAGE_03_URL" alt="Dataset sample 3" width="18%">
-  <img src="DATASET_IMAGE_04_URL" alt="Dataset sample 4" width="18%">
-  <img src="DATASET_IMAGE_05_URL" alt="Dataset sample 5" width="18%">
+  <img src="assets/dataset.png" alt="Selected photographs from the Jeju image collection" width="100%">
 </p>
 <p align="center">
   <sub>Selected photographs from the Jeju image collection.</sub>
 </p>
--->
 
-The original image dataset, target images, and Blender scene files are not included in this repository.
+The full-resolution source dataset, original input assets, and Blender scene files are not distributed with this repository. The `assets/` directory contains presentation images for this README only.
+
+<br>
 
 ## Requirements
 
 | Component | Requirement |
 | :--- | :--- |
-| Python | 3.8 |
-| Blender | 4.0 |
+| Python | 3.8 or later |
+| Blender | 4.0 or later |
 | Dependencies | OpenCV, NumPy, psutil |
+
+<br>
 
 ## Project Structure
 
 ```text
-photo-mosaic-blender/
+Photo-Mosaic/
+├── assets/                  # README illustrations and previews
 ├── mosaic_generator/        # Photo matching and layout generation
 ├── blender_mosaic/          # Blender scene construction
 ├── generate_mosaic.py       # Mosaic layout entry point
@@ -101,15 +100,19 @@ photo-mosaic-blender/
 └── README.md
 ```
 
+<br>
+
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/photo-mosaic-blender.git
-cd photo-mosaic-blender
+git clone https://github.com/YOUR_USERNAME/Photo-Mosaic.git
+cd Photo-Mosaic
 pip install -r requirements.txt
 ```
 
 Scene construction runs in Blender's built-in Python environment.
+
+<br>
 
 ## Usage
 
@@ -118,7 +121,7 @@ Scene construction runs in Blender's built-in Python environment.
 Save a Blender scene in the project directory and organize the input files as follows:
 
 ```text
-photo-mosaic-blender/
+Photo-Mosaic/
 ├── scene.blend
 ├── character/
 │   └── chunga-resize.png    # Target image (PNG with alpha channel)
@@ -153,6 +156,8 @@ The script constructs an editable Blender scene with individual textured photo p
 
 > Run layout generation from the directory containing the Blender scene. Keep `mosaic_data.json` and the source photo folders in that directory so Blender can resolve the relative image paths. Save the scene after construction.
 
+<br>
+
 ## Acknowledgments
 
-본 연구는 과학기술정보통신부 및 정보통신기획평가원의 생성AI선도인재양성사업 (IITP-2026-RS-2026-25545512) 및 정부(과학기술정보통신부)의 재원으로 한국연구재단의 지원(RS-2025-00554526)을 받아 수행된 연구임.
+This work was supported by the Institute of Information & Communications Technology Planning & Evaluation (IITP) under the Leading Generative AI Human Resources Development (Grant No. IITP-2026-RS-2026-25545512) grant funded by the Korea government (MSIT).
